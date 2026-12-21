@@ -41,7 +41,7 @@ END
 
 APPEND TAEROM
 IF ~~ THEN BEGIN 1b
-  SAY @1000048 /* ~Ah, this will make a fine suit of plate for a governor or better. Nobility like exotic materials and don't care much about the price. Probably close to 20,000 gold for a tenday's work when I'm finished.~ */
+  SAY @1000047 /* ~Ah, this will make a fine suit of plate for a governor or better. Nobility like exotic materials and don't care much about the price. Probably close to 20,000 gold for a tenday's work when I'm finished.~ */
   IF ~~ THEN DO ~TakePartyItem("MISC12")
 DestroyItem("MISC12")
 GiveGoldForce(500)
