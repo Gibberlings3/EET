@@ -2889,9 +2889,7 @@ BEGIN
   /////////////////////////////////////////////////////////////////////////////////////////////////////
   //BCS patching                                                                                     //
   /////////////////////////////////////////////////////////////////////////////////////////////////////
-  ELSE PATCH_IF ("%filetype%" STR_EQ "SC
-CR
-CO") BEGIN
+  ELSE PATCH_IF ("%filetype%" STR_EQ "SC%LNL%CR%LNL%CO") BEGIN
     //PATCH_PRINT ~Patching compiled script file %SOURCE_FILESPEC%...~
 
     DECOMPILE_AND_PATCH BEGIN
